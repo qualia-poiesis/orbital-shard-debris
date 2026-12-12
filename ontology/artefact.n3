@@ -36,3 +36,5 @@ part:shard a made:DebrisShard , made:Component ;
 <https://qualia.poiesis.org/entities/orbital-shard-debris> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/orbital-shard-debris> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/orbital-shard-debris#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/orbital-shard-debris#socket-stocking-aref> .
