@@ -32,3 +32,13 @@ artifacts:
   gtop_q42: "dist/orbital-shard-debris-gtop.q42"
   index_q42: "dist/index.q42"
   artefact_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:f5272ceb3d3caffa8bb96aaada6e2eaf9e76f63319026b34380d9bee0c6a5d1f"
+  pre_upgrade_sha256: "f5272ceb3d3caffa8bb96aaada6e2eaf9e76f63319026b34380d9bee0c6a5d1f"
