@@ -1,6 +1,6 @@
 # Asset Upgrade & Publication Audit — `orbital-shard-debris`
 
-- **Local Path:** `C:\github\poiesis\orbital-shard-debris`
+- **Local Path:** `urn:local:sanitized-path
 - **Target GitHub Repository:** `https://github.com/qualia-poiesis/orbital-shard-debris` (**NOT ON GITHUB**)
 - **Asset Family:** `cosmic_orbital_m0`
 - **Assigned Execution Batch:** **Wave 7 — M0 Cosmic, Space-Weather & Orbital Manifolds**
@@ -38,7 +38,7 @@
 - **QUDT Physical Units:** `False` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`urn:local:sanitized-path)
 - **`bioportal-aero`** (*Adverse Event Reporting ontology*, tier `T3_BioPortalApiReady`, migrate OWL -> SHACL+N3)
 - **`artxscienceinternational-wikidata`** (*Wikidata entry for Art × Science International*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL)
 - **`dbpedia`** (*DBpedia*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3, **Colab High-RAM Burst**)

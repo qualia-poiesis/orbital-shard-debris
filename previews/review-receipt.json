@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 12352,
-    "path": "\\\\?\\C:\\github\\synth\\production\\orbital-shard-debris-20261203-a\\orbital-shard-debris.10d",
+    "path": "\\/?/<workspace>/synth/production/orbital-shard-debris-20261203-a/orbital-shard-debris.10d",
     "sha256": "0e2d78dd7d3b9047f070c99c7f5e610de89fb46bfd9a0d06afe103c29f12fa48"
   },
   "textures": {

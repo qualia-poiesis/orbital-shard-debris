@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/orbital-shard-debris",
+  "@id": "https://ns.civics.au/entities/orbital-shard-debris",
   "slug": "orbital-shard-debris",
   "source_repo": "poiesis",
   "asset_class": "vehicle",
