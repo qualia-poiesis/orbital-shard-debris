@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 204352,
-    "path": "\\\\?\\C:\\github\\poiesis\\orbital-shard-debris\\dist\\orbital-shard-debris.10d",
+    "path": "orbital-shard-debris/dist/orbital-shard-debris.10d",
     "sha256": "ff8f624e58199994cdabae4b03946b593c5397e3e46424168b477a45f4dcf211"
   },
   "textures": {
     "asset_key": "outputs/orbital-shard-debris.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\orbital-shard-debris\\dist\\orbital-shard-debris.hmc",
+    "hmc_path": "orbital-shard-debris/dist/orbital-shard-debris.hmc",
     "hmc_sha256": "4b7b790ecb137c56511d869a918c8e6375c2887d72599e8b07ffb4e5fee0e288",
     "requested": 0,
     "resident": 0
